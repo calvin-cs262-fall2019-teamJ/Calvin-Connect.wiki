@@ -1,0 +1,1 @@
+Following is our draft Domain UML diagram for Calvin Connect. It defines the association between classes User, Position, Post, and Department. 
