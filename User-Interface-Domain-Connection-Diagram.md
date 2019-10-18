@@ -1,0 +1,1 @@
+![](https://github.com/calvin-cs262-fall2019-teamJ/client/blob/master/miscellaneous/UI%20Model%20Connection%20Diagram.PNG?raw=true)
