@@ -5,8 +5,7 @@
   * [User Interface Model](https://github.com/calvin-cs262-fall2019-teamJ/client/wiki/User-Model-Interface-(Individual-Pages))
   * [User Interface Connection Diagram](https://github.com/calvin-cs262-fall2019-teamJ/client/wiki/User-Interface-Domain-Connection-Diagram)
   * Deployment Model
-* [Supplemental Specifications](https://github.com/calvin-cs262-fall2019-teamJ/client/wiki/Written-Specifications)
-* Presentation slides
+* [Supplemental Specifications](https://github.com/calvin-cs262-fall2019-teamJ/client/wiki/Supplemental-Specifications)
 * Usability Testing
   * Script
   * Report
