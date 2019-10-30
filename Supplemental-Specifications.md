@@ -1,5 +1,5 @@
-* * USABILITY
-** Emulating Facebook or LinkedIn's design for familiarity, so the user is more comfortable with our new app
+* USABILITY
+* * Emulating Facebook or LinkedIn's design for familiarity, so the user is more comfortable with our new app
 ** Design will include [Calvin's official branded colors](https://calvin.edu/dotAsset/f784aa74-291f-45b1-b45c-d6455663bcb4)
 ** Providing tutorials for first time users
 
