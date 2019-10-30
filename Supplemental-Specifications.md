@@ -1,3 +1,4 @@
+* [Calvin's official branded colors](https://calvin.edu/dotAsset/f784aa74-291f-45b1-b45c-d6455663bcb4)
 # Usability
 For our design aesthetic, we are taking a more modern, minimalist approach to Calvin's
 branding. By incorporating Calvin's official branded colors with a fresh design, it is still
