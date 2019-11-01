@@ -12,3 +12,4 @@
 * Firebase
   * [User Data](https://console.firebase.google.com/u/0/project/cs262j/storage/cs262j.appspot.com/files~2FuserData~2F)
   * [Department Data](https://console.firebase.google.com/u/0/project/cs262j/storage/cs262j.appspot.com/files~2FdepartmentData~2F)
+  * [Institute Data] (https://console.firebase.google.com/project/cs262j/storage/cs262j.appspot.com/files~2FInstituteData~2F)
