@@ -1,5 +1,5 @@
 * USABILITY
-  * Design of our app should allow users to know how to use the app within 5 minutes.
+  * Design of our app should allow users to know how to use the app within 5 minutes without additional help.
   * Design will use [Calvin's official branded colors](https://calvin.edu/dotAsset/f784aa74-291f-45b1-b45c-d6455663bcb4).
   * The app will provide tutorials for first time users.
 
