@@ -7,7 +7,7 @@
   * Deployment Model
 * [Supplemental Specifications](https://github.com/calvin-cs262-fall2019-teamJ/client/wiki/Supplemental-Specifications)
 * Usability Testing
-  * Script
+  * [Script](https://github.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/wiki/Usability-Test-Script)
   * [Report](https://github.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/wiki/Usability-Test-Report)
 * Firebase
   * [Database](https://console.firebase.google.com/u/0/project/cs262j/database/firestore/data~2Fuser~2Fahc6)
