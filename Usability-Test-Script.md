@@ -23,7 +23,7 @@ Do you have any questions before we begin?
 1. General Tasks - We will now ask you to perform some general tasks. To reiterate, we encourage you to think out loud as much as possible through these tasks.
 
    * Login/Signup - Please sign in using the account information we have given you. Are all the elements clear? How does this page make you feel initially?  
-User email: kvlinden@calvin.com  
+User email: <kvlinden@calvin.com>
 Password: test123
 
    * Now you want to find the information about yourself as Keith VanderLinden, have you ever lived in UK? 
