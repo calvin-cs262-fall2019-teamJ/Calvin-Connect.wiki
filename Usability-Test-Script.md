@@ -22,23 +22,23 @@ Do you have any questions before we begin?
 
 1. General Tasks - We will now ask you to perform some general tasks. To reiterate, we encourage you to think out loud as much as possible through these tasks.
 
-* * Login/Signup - Please sign in using the account information we have given you. Are all the elements clear? How does this page make you feel initially?
+ * Login/Signup - Please sign in using the account information we have given you. Are all the elements clear? How does this page make you feel initially?
 User email: kvlinden@calvin.com
 Password: test123
 
-** Now you want to find the information about yourself as Keith VanderLinden, have you ever lived in UK? 
+ * Now you want to find the information about yourself as Keith VanderLinden, have you ever lived in UK? 
 
-** Now you want to find a mentor, navigate to the mentor page and request someone in your (the CS) department who graduated in 2004 to be your mentor. 
+ * Now you want to find a mentor, navigate to the mentor page and request someone in your (the CS) department who graduated in 2004 to be your mentor. 
 
-** Whoops! You actually meant to request Leslie Park from the Physics department. Please cancel your request to Derek Benneik and request Leslie Park instead.
+ * Whoops! You actually meant to request Leslie Park from the Physics department. Please cancel your request to Derek Benneik and request Leslie Park instead.
 
-** Our newsfeed offers posts to be both anonymous or show the user that posted. Can you tell me what Mary Meldrin's most recent posting was about?
+ * Our newsfeed offers posts to be both anonymous or show the user that posted. Can you tell me what Mary Meldrin's most recent posting was about?
 
-** Now you want to create a post. Let’s write a message and post it!
+ * Now you want to create a post. Let’s write a message and post it!
 
-** Your notifications are off by default. Can you turn them on? Also, please find your phone number that is linked to your account.
+ * Your notifications are off by default. Can you turn them on? Also, please find your phone number that is linked to your account.
 
-** You got a message from Johana James about an internship. Can you go to chat page and respond back to her?
+ * You got a message from Johana James about an internship. Can you go to chat page and respond back to her?
 
 2. Final observations - Do you think our app exceed your initial expectations? What was the most challenging task and why? Are there any core features you want to add?  Would you consider using Calvin Connect? 
 
