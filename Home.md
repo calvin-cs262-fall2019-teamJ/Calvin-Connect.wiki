@@ -4,7 +4,7 @@
   * [Domain Model](https://github.com/calvin-cs262-fall2019-teamJ/client/wiki/Domain-Model)
   * [User Interface Model](https://github.com/calvin-cs262-fall2019-teamJ/client/wiki/User-Model-Interface-(Individual-Pages))
   * [User Interface Connection Diagram](https://github.com/calvin-cs262-fall2019-teamJ/client/wiki/User-Interface-Domain-Connection-Diagram)
-  * Deployment Model
+  * [Deployment Model](https://github.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/wiki/Deployment-Diagram)
 * [Supplemental Specifications](https://github.com/calvin-cs262-fall2019-teamJ/client/wiki/Supplemental-Specifications)
 * Usability Testing
   * [Script](https://github.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/wiki/Usability-Test-Script)
