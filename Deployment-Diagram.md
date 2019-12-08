@@ -1,1 +1,1 @@
-![](file:///C:/Users/corab/Downloads/Deployment%20Diagram-page0001.jpg)
+![](https://raw.githubusercontent.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/master/miscellaneous/Deployment%20Diagram.jpg)
