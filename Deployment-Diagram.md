@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/master/miscellaneous/Deployment%20Diagram.jpg)
+![](https://https://raw.githubusercontent.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/master/miscellaneous/Deployment%20Diagram.PNG)
