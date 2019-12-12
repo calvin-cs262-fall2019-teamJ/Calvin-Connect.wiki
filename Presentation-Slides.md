@@ -1,0 +1,7 @@
+![](https://raw.githubusercontent.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/master/miscellaneous/Final%20Presentation%20Slides/Calvin%20Connect%20Final%20Presentation.jpg)
+![](https://raw.githubusercontent.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/master/miscellaneous/Final%20Presentation%20Slides/Calvin%20Connect%20Final%20Presentation%20(1).jpg)
+![](https://raw.githubusercontent.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/master/miscellaneous/Final%20Presentation%20Slides/Calvin%20Connect%20Final%20Presentation%20(2).jpg)
+![](https://raw.githubusercontent.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/master/miscellaneous/Final%20Presentation%20Slides/Calvin%20Connect%20Final%20Presentation%20(2).jpg)
+![](https://raw.githubusercontent.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/master/miscellaneous/Final%20Presentation%20Slides/Calvin%20Connect%20Final%20Presentation%20(2).jpg)
+![](https://raw.githubusercontent.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/master/miscellaneous/Final%20Presentation%20Slides/Calvin%20Connect%20Final%20Presentation%20(2).jpg)
+![](https://raw.githubusercontent.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/master/miscellaneous/Final%20Presentation%20Slides/Calvin%20Connect%20Final%20Presentation%20(2).jpg)
