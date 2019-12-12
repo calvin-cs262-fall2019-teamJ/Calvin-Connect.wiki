@@ -6,7 +6,7 @@
   * [User Interface Connection Diagram](https://github.com/calvin-cs262-fall2019-teamJ/client/wiki/User-Interface-Domain-Connection-Diagram)
   * [Deployment Model](https://github.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/wiki/Deployment-Diagram)
 * [Supplemental Specifications](https://github.com/calvin-cs262-fall2019-teamJ/client/wiki/Supplemental-Specifications)
-* [Presentation Slides]()
+* [Presentation Slides](https://docs.google.com/presentation/d/1kave_8dlRqtbrQ-61QEhbpFTO0prB1kLWfjBBS8fwxU/edit)
 * Usability Testing
   * [Script](https://github.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/wiki/Usability-Test-Script)
   * [Report](https://github.com/calvin-cs262-fall2019-teamJ/Calvin-Connect/wiki/Usability-Test-Report)
